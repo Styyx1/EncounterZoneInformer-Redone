@@ -4,7 +4,7 @@ namespace EZI {
 
 	using EventResult = RE::BSEventNotifyControl;
 
-	struct Informer : REX::Singleton<Informer>, RE::BSTEventSink<RE::BGSActorCellEvent> {
+	struct Informer : REX::TSingleton<Informer>, RE::BSTEventSink<RE::BGSActorCellEvent> {
 
 		enum class LevelGapType : uint16_t
 		{

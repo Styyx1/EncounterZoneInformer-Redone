@@ -5,7 +5,7 @@ set_xmakever("2.8.2")
 includes("lib/commonlibsse")
 
 -- set project
-set_project("EncounterZoneInformer")
+set_project("styyx-ezir")
 set_version("1.0.0")
 set_license("GPL-3.0")
 
@@ -26,14 +26,14 @@ set_config("commonlib_toml", true)
 
 
 -- targets
-target("EncounterZoneInformer")
+target("styyx-ezir")
     -- add dependencies to target
     add_deps("commonlibsse")
     add_deps("commonlib-shared")
 
     -- add commonlibsse plugin
     add_rules("commonlibsse.plugin", {
-        name = "EncounterZoneInformer",
+        name = "styyx-ezir",
         author = "styyx",
     })
 

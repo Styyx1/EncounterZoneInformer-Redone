@@ -1,23 +1,53 @@
 {
+    ["linux|x86_64"] = {
+        ["cmake#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "33a3d2592b35c2e02b01b0824a9f017a787ddec1",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "4.2.3"
+        },
+        ["ninja#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "33a3d2592b35c2e02b01b0824a9f017a787ddec1",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "v1.13.1"
+        },
+        ["spdlog v1.16.0#09c8c173"] = {
+            repo = {
+                branch = "master",
+                commit = "33a3d2592b35c2e02b01b0824a9f017a787ddec1",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "v1.16.0"
+        },
+        ["toml11 v4.4.0#f56260b5"] = {
+            repo = {
+                branch = "master",
+                commit = "33a3d2592b35c2e02b01b0824a9f017a787ddec1",
+                url = "https://gitlab.com/tboox/xmake-repo.git"
+            },
+            version = "v4.4.0"
+        }
+    },
     __meta__ = {
         version = "1.0"
     },
     ["windows|x64"] = {
-        ["cmake#31fecfc4"] = {
-            repo = {
-                branch = "master",
-                commit = "30bf09689d5f65e9ea4e3904ceb675f8f04f0789",
-                url = "https://github.com/xmake-io/xmake-repo.git"
-            },
+        ["cmake#f56260b5"] = {
             version = "3.31.6-msvc6"
         },
-        ["spdlog#9c36f0a9"] = {
-            repo = {
-                branch = "master",
-                commit = "d885463d7cea3253b436ded2f4f17fd8423c4eaa",
-                url = "https://github.com/xmake-io/xmake-repo.git"
-            },
-            version = "v1.15.3"
+        ["ninja#f56260b5"] = {
+            version = "1.12.1"
+        },
+        ["spdlog#09c8c173"] = {
+            version = "v1.17.0"
+        },
+        ["toml11#f56260b5"] = {
+            version = "v4.4.0"
         }
     }
 }
